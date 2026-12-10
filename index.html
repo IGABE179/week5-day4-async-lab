@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Async Lab · Week 5 Day 4</title>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900">
+    <main class="mx-auto max-w-5xl space-y-6 p-6">
+      <header>
+        <h1 class="text-3xl font-bold">Async Lab</h1>
+        <p class="text-slate-600">fetch, async/await, loading and error states, Promise.all and allSettled.</p>
+      </header>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <section class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+          <h2 class="text-xl font-semibold">Random quote</h2>
+          <blockquote class="mt-3">
+            <p id="quote-text" class="text-lg italic">Click the button for a quote.</p>
+            <footer id="quote-author" class="mt-1 text-sm text-slate-500"></footer>
+          </blockquote>
+          <button id="quote-btn" type="button" class="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-white disabled:opacity-50">New quote</button>
+          <p id="quote-status" class="mt-2 text-sm text-slate-600" aria-live="polite"></p>
+        </section>
+
+        <section class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+          <h2 class="text-xl font-semibold">Kigali weather</h2>
+          <p id="weather" class="mt-3 text-3xl font-bold" aria-live="polite"></p>
+          <p class="mt-1 text-sm text-slate-500">Data from Open-Meteo</p>
+        </section>
+      </div>
+
+      <section>
+        <h2 class="mb-2 text-xl font-semibold">Products</h2>
+        <p id="products-status" class="mb-3 text-sm text-slate-600" aria-live="polite"></p>
+        <div id="products" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <section class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+          <h2 class="text-xl font-semibold">Users and posts (Promise.all)</h2>
+          <p id="users-status" class="mt-2 text-sm text-slate-600" aria-live="polite"></p>
+          <ul id="users" class="mt-3 space-y-2"></ul>
+        </section>
+
+        <section class="rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+          <h2 class="text-xl font-semibold">Partial failure (Promise.allSettled)</h2>
+          <p class="mt-2 text-sm text-slate-600">One URL is broken on purpose; the others still show.</p>
+          <ul id="settled" class="mt-3 space-y-2" aria-live="polite"></ul>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
